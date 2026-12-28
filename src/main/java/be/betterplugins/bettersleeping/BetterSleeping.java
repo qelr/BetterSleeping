@@ -13,7 +13,6 @@ import be.betterplugins.bettersleeping.model.sleeping.SleepWorldManager;
 import be.betterplugins.bettersleeping.model.world.WorldState;
 import be.betterplugins.bettersleeping.model.world.WorldStateHandler;
 import be.betterplugins.bettersleeping.runnables.BossBarRunnable;
-import be.betterplugins.bettersleeping.util.BStatsHandler;
 import be.betterplugins.bettersleeping.util.FileLogger;
 import be.betterplugins.bettersleeping.util.migration.SettingsMigrator;
 import be.betterplugins.core.commands.BPCommandHandler;
@@ -146,8 +145,7 @@ public class BetterSleeping extends JavaPlugin implements IReloadable
             injector.getInstance(PapiExpansion.class).register();
         }
 
-        // Enable bStats
-        injector.getInstance(BStatsHandler.class);
+        // bStats is not enabled in this fork: its id belongs to the original project
     }
 
     /**

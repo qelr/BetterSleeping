@@ -6,7 +6,7 @@
 
     <groupId>be.betterplugins.bettersleeping</groupId>
     <artifactId>bettersleeping</artifactId>
-    <version>4.0.2</version>
+    <version>4.0.2-qelr.1</version>
 
     <properties>
         <maven.compiler.target>1.8</maven.compiler.target>
@@ -193,6 +193,14 @@
             <resource>
                 <directory>src/main/resources</directory>
                 <filtering>true</filtering>
+            </resource>
+            <resource>
+                <directory>${project.basedir}</directory>
+                <includes>
+                    <include>LICENSE</include>
+                    <include>CHANGES-FORK.md</include>
+                </includes>
+                <targetPath>META-INF/bettersleeping</targetPath>
             </resource>
         </resources>
 
